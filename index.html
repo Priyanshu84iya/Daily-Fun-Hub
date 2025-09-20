@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Fun Hub - API Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Daily Fun Hub</h1>
+            <div class="header-controls">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button id="refresh-btn" class="refresh-btn">Refresh All</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="content-section">
+                <h2>Joke</h2>
+                <p id="joke-content" class="placeholder">Your joke will appear here...</p>
+            </section>
+
+            <section class="content-section">
+                <h2>Quote</h2>
+                <p id="quote-content" class="placeholder">Your inspirational quote will appear here...</p>
+            </section>
+
+            <section class="content-section">
+                <h2>Random Fact</h2>
+                <p id="fact-content" class="placeholder">Your random fact will appear here...</p>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Daily Fun Hub. Powered by various free APIs.</p>
+            <div class="creator-info">
+                <p>Created by 
+                    <a href="https://instagram.com/pry_uchiha" target="_blank" rel="noopener noreferrer">
+                        📸 @pry_uchiha
+                    </a> | 
+                    <a href="https://github.com/Priyanshu84iya" target="_blank" rel="noopener noreferrer">
+                        💻 Priyanshu84iya
+                    </a>
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Loading...</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
